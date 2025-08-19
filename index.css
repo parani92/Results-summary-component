@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow-y: hidden; /* Hide vertical scroll */
+  font-family: sans-serif;
+  background-color: rgb(231, 245, 250);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 2rem;
+}
+
+.one {
+  width: 250px;
+  height: 350px;
+  border: 2px solid blue;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.container1 {
+  background-color: hsl(252, 100%, 67%);
+  text-align: center;
+  color: hsl(241, 100%, 89%);
+  padding: 1rem;
+  z-index: 1;
+}
+
+.container1 h3 {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: hsla(256, 72%, 46%, 1);
+  margin: 1.5rem auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle span {
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  line-height: 1;
+}
+
+.circle small {
+  font-size: 14px;
+  color: hsl(241, 100%, 89%);
+}
+
+.container1 h2 {
+  margin-top: 1rem;
+  color: hsl(221, 100%, 96%);
+}
+
+.container1 .info {
+  margin-top: 1rem;
+  font-size: 14px;
+  line-height: 1.4;
+  padding: 0 10px;
+}
+
+.container2 {
+  background-color: white;
+  padding: 1rem;
+  position: relative;
+  right: 3rem;
+}
+
+.container2 h3 {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 1rem;
+}
+
+.do {
+  margin-top: 10px;
+}
+
+.score {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px 15px;
+  border-radius: 24px;
+  font-size: 14px;
+}
+
+.score img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.score span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+/* Colors */
+.reaction {
+  background-color: hsl(0, 100%, 97%);
+}
+.reaction span {
+  color: hsl(0, 100%, 67%);
+}
+
+.memory {
+  background-color: hsl(39, 100%, 97%);
+}
+.memory span {
+  color: hsl(39, 100%, 56%);
+}
+
+.verbal {
+  background-color: hsl(166, 100%, 97%);
+}
+.verbal span {
+  color: hsl(166, 100%, 37%);
+}
+
+.visual {
+  background-color: hsl(234, 85%, 97%);
+}
+.visual span {
+  color: hsl(234, 85%, 45%);
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 50px;
+  border-radius: 24px;
+  border: none;
+  background-color: rgb(35, 34, 58);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    left: 0;
+    top: 0;
+  }
+
+  .container1{
+    position: relative;
+    top:20px;
+  }
+  .container2{
+   position: relative;
+   left: 1px; 
+   bottom: 25px;
+  }
+
+  .container1 {
+    z-index: 2;
+  }
+
+  .container2 {
+    z-index: 1;
+    position: relative;
+  }
+}
